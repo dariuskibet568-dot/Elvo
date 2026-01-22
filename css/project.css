@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #bbb;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-bottom: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 25px;
+    font-size: 14px;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.primary {
+    background: #00c896;
+    color: #000;
+}
+
+.primary:hover {
+    background: #00b087;
+}
+
+.secondary {
+    border: 1px solid #555;
+    color: #fff;
+}
+
+.secondary:hover {
+    border-color: #00c896;
+}
+
+/* IMAGE CARD */
+.image-card {
+    background: #111;
+    padding: 15px;
+    border-radius: 16px;
+    display: inline-block;
+}
+
+.image-card img {
+    width: 100%;
+    max-width: 520px;
+    border-radius: 12px;
+}
